@@ -1,0 +1,42 @@
+{
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "node": true
+  },
+  "extends": [
+    "eslint:recommended",
+    "plugin:playwright/recommended"
+  ],
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  },
+  "plugins": [
+    "playwright"
+  ],
+  "rules": {
+    "indent": ["error", 2],
+    "linebreak-style": ["error", "unix"],
+    "quotes": ["error", "single"],
+    "semi": ["error", "always"],
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
+    "no-console": "off",
+    "playwright/no-wait-for-timeout": "warn",
+    "playwright/no-element-handle": "warn",
+    "playwright/no-eval": "error",
+    "playwright/no-focused-test": "error",
+    "playwright/no-skipped-test": "warn",
+    "playwright/valid-expect": "error",
+    "playwright/prefer-web-first-assertions": "warn",
+    "playwright/no-useless-await": "warn"
+  },
+  "overrides": [
+    {
+      "files": ["tests/**/*.spec.js"],
+      "rules": {
+        "playwright/expect-expect": "off"
+      }
+    }
+  ]
+}

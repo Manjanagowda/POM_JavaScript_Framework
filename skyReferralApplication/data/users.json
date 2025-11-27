@@ -1,0 +1,44 @@
+{
+  "automation": {
+    "email": "automation@skypointcloud.com",
+    "password": "Bangalore@1",
+    "role": "automation_user",
+    "displayName": "Automation User"
+  },
+  "outlook": {
+    "email": "automation@skypointcloud.com",
+    "password": "Bangalore@1",
+    "role": "email_sender",
+    "displayName": "Automation Email User"
+  },
+  "recipient": {
+    "email": "demouser3@skypoint.ai",
+    "displayName": "Demo User 3"
+  },
+  "testUsers": {
+    "user1": {
+      "email": "testuser1@example.com",
+      "password": "TestPassword123!",
+      "role": "standard_user",
+      "displayName": "Test User 1"
+    },
+    "user2": {
+      "email": "testuser2@example.com",
+      "password": "TestPassword456!",
+      "role": "standard_user",
+      "displayName": "Test User 2"
+    }
+  },
+  "invalidUsers": {
+    "invalidEmail": {
+      "email": "invalid@example.com",
+      "password": "wrongpassword",
+      "displayName": "Invalid User"
+    },
+    "emptyCredentials": {
+      "email": "",
+      "password": "",
+      "displayName": "Empty Credentials"
+    }
+  }
+}
